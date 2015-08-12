@@ -69,6 +69,7 @@
 ** Configuration
    
 *** Main configuration
+   host_vars/jeto.local for example
    #+BEGIN_SRC yaml
      #enter your main admin user
      admin_name: username 
@@ -114,21 +115,15 @@
      GOOGLE_LIMIT_DOMAIN = None
    #+END_SRC
     
-    
-*** jeto
-    jeto/defaults/main.yml
-    jeto_server_name:
-*** nginx-api
-    nginx-api/defaults/main.yml
-    nginx_api_user:
-    nginx_api_home:
-*** htpasswd-api
-    htpasswd-api/defaults/main.yml
-    htpasswd_api_user:
-*** vagrant-worker
-    vagrant-worker/defaults/main.yml
-    vagrant_worker_user:
-    vagrant_worker_home:
+**** Variables    
+***** jeto
+    in jeto/defaults/main.yml =jeto_server_name=
+***** nginx-api
+    in nginx-api/defaults/main.yml =nginx_api_user= and =nginx_api_home=
+***** htpasswd-api
+    in htpasswd-api/defaults/main.yml =htpasswd_api_user=
+***** vagrant-worker
+    in vagrant-worker/defaults/main.yml =vagrant_worker_user= and =vagrant_worker_home=
     
 ** Prepare your computer
    - ensure your admin user can sudo as a user
